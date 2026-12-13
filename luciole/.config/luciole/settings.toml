@@ -1,0 +1,15 @@
+schema_version = 1
+
+[browser]
+always_show_status_bar = true
+color_scheme = "dark"
+corner_radius_scale = 0.3
+directories_first = true
+group_by = "none"
+hidden_last = false
+list_icon_size = 32
+show_hidden = true
+sort_by = "name"
+sort_descending = false
+terminal_command = "ghostty"
+view_mode = "list"
