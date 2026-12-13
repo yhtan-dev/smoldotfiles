@@ -1,0 +1,59 @@
+[animation]
+enabled = true
+curve = "spring:0.95,1000"
+
+[animation.windows_in]
+enabled = true
+curve = "spring:1,900"
+style = "popin"
+
+[animation.windows_out]
+enabled = true
+curve = "spring:1,1400"
+style = "popin"
+
+[animation.windows_move]
+enabled = true
+
+[animation.windows_resize]
+enabled = true
+
+[animation.windows_opacity]
+enabled = true
+
+[animation.workspaces]
+style = "slide"
+enabled = true
+
+[animation.overview]
+enabled = true
+curve = "spring:1,800"
+workspace_curve = "spring:1,1000"
+
+[animation.scratchpad]
+enabled = true
+dim = 0.8
+blur = false
+
+[animation.dialogs]
+enabled = true
+dim = 0.3
+
+[animation.border]
+enabled = true
+
+[animation.dim_unfocused]
+enabled = true
+dim = 0.0
+
+[animation.layers]
+enabled = false
+
+[animation.windows_drag]
+physics = true
+stiffness = 36.0
+damping = 6.5
+coupling = 100.0
+pointer_response = 2.0
+max_displacement_px = 200.0
+settle_after_pause_s = 0.25

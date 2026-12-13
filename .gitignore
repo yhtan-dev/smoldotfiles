@@ -1,1 +1,7 @@
-adwaita-icons/*
+# monitors
+umbriel/.config/umbriel/monitors.toml
+mango/.config/monitor.conf
+
+# ignore noctalia auto generation
+qt/.config/qt6ct/colors/noctalia.conf
+umbriel/.config/umbriel/noctalia.toml

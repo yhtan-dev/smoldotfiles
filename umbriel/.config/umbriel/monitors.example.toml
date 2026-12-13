@@ -1,0 +1,9 @@
+# cp this file as monitors.toml
+
+[output.eDP-1]
+workspace_axis="horizontal"
+min_workspaces = 9
+mode = "1920x1200@60"
+position = [0, 0]
+scale = 1.25
+focus_at_startup = true
