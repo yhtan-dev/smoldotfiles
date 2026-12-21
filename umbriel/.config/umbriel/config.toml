@@ -14,17 +14,17 @@
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
 files = [
-    "noctalia.toml",
     "binds.toml",
     "monitors.toml",
     "appearance.toml",
     "layout.toml",
     "animations.toml",
+    "rules.toml"
 ]
 
 
 [include.optional]
-files = []
+files = ["cursor.toml", "noctalia.toml"]
 
 # ==============================================================================
 # General
@@ -33,6 +33,7 @@ files = []
 #
 [general]
 autostart = ["noctalia"]
+show_cheatsheet = false
 # xwayland = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true

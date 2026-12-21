@@ -1,0 +1,10 @@
+# Managed by the Noctalia cursor plugin - edits here are overwritten.
+[input.cursor]
+theme = "perlica"
+size = 64
+hide_when_typing = false
+hide_timeout_ms = 0
+
+[environment]
+XCURSOR_THEME = "perlica"
+XCURSOR_SIZE = "64"

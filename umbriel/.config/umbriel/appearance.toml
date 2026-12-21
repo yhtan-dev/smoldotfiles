@@ -16,7 +16,7 @@ opaque_fullscreen = true
 [appearance.blur]
 enabled = true
 client_requests = true
-optimized = true
+optimized = false
 passes = 4
 radius = 4
 noise = 0.02

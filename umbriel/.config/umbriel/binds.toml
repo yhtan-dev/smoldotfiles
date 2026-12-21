@@ -7,8 +7,10 @@
 [keybinds]
 
 # Applications and session
-"Mod+Return" = { action = "spawn ghostty", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", allow_when_locked = true }
+"Mod+Shift+C" = { action = "spawn noctalia msg plugin oldirtty/color_picker:service all pick", allow_when_locked = true }
 "Mod+Q" = { action = "window-close", repeat = false }
 # "Mod+Escape" = "session-quit"
 # "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
